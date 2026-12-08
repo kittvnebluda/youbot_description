@@ -7,6 +7,7 @@ catkin_package(
   CATKIN_DEPENDS
 )
 
-install(DIRECTORY controller meshes robots urdf
-        DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION})
-
+install(
+    DIRECTORY controller meshes robots urdf
+    DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
+)
