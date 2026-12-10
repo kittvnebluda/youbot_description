@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<root xmlns:xacro="http://playerstage.sourceforge.net/gazebo/xmlschema/#interface">
-
-  <xacro:include filename="$(find youbot_description)/urdf/sensors/asus_xtion_camera.gazebo.xacro"/>
+<root xmlns:xacro="http://ros.org/wiki/xacro">
 
   <property name="eye_x_offset" value="0.03"/>
   <property name="eye_y_offset" value="0.035"/>
@@ -136,10 +134,6 @@
     <xacro:asus_xtion_eye suffix="laser_optical" parent="${name}">
       <origin xyz="${eye_x_offset} ${eye_y_offset - 0.09} 0" rpy="${M_PI/2} 0 ${-M_PI/2}"/>
     </xacro:asus_xtion_eye>
-
-    <!-- for simulation -->
-    <xacro:asus_xtion_camera_gazebo name="${name}"/>
-
   </xacro:macro>
 
 </root>

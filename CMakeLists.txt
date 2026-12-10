@@ -3,10 +3,7 @@ project(youbot_description)
 
 find_package(ament_cmake REQUIRED)
 
-install(
-    DIRECTORY controller meshes robots urdf
-    DESTINATION share/${PROJECT_NAME}
-)
+install(DIRECTORY meshes robots urdf DESTINATION share/${PROJECT_NAME})
 
 if(BUILD_TESTING)
     find_package(ament_lint_auto REQUIRED)

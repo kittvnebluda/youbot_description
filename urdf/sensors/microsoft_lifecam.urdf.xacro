@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<root xmlns:sensor="http://playerstage.sourceforge.net/gazebo/xmlschema/#sensor" xmlns:controller="http://playerstage.sourceforge.net/gazebo/xmlschema/#controller" xmlns:interface="http://playerstage.sourceforge.net/gazebo/xmlschema/#interface" xmlns:xacro="http://ros.org/wiki/xacro">
-
-  <xacro:include filename="$(find youbot_description)/urdf/sensors/microsoft_lifecam.gazebo.xacro"/>
+<root xmlns:xacro="http://ros.org/wiki/xacro">
 
   <xacro:macro name="microsoft_lifecam" params="name parent *origin">
     <joint name="${name}_camera_joint" type="fixed">
@@ -31,10 +29,6 @@
         </geometry>
       </collision>
     </link>
-
-    <!-- for simulation -->
-    <xacro:microsoft_lifecam_gazebo name="${name}"/>
-
   </xacro:macro>
 
 </root>
