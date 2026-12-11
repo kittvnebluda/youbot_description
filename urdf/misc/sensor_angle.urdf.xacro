@@ -59,7 +59,7 @@
     </link>
 
     <joint name="${name}_part2_joint" type="fixed">
-      <origin xyz="${-((sensor_angle_depth/2) - (sensor_angle_height/2))} 0 ${((sensor_angle_depth/2) - (sensor_angle_height/2))}" rpy="0 ${M_PI/2} 0 "/>
+      <origin xyz="${-((sensor_angle_depth/2) - (sensor_angle_height/2))} 0 ${((sensor_angle_depth/2) - (sensor_angle_height/2))}" rpy="0 ${pi/2} 0 "/>
       <parent link="${name}_part1_link"/>
       <child link="${name}_part2_link"/>
     </joint>

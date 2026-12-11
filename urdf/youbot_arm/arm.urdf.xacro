@@ -42,7 +42,7 @@
 
     <!-- joint between arm_0_link and arm_1_link -->
     <joint name="${name}_joint_1" type="revolute">
-      <origin xyz="0.024 0 0.096" rpy="0 0 ${170 * M_PI / 180}"/>
+      <origin xyz="0.024 0 0.096" rpy="0 0 ${170 * pi / 180}"/>
       <parent link="${name}_link_0"/>
       <child link="${name}_link_1"/>
       <axis xyz="0 0 -1"/>
@@ -50,10 +50,10 @@
       <dynamics damping="1" friction="1"/>
       <!-- damping - N*s/m, N*s*m/rad -->
       <!-- friction - N, N*m -->
-      <limit effort="${9.5}" velocity="${M_PI / 2.0}" lower="0" upper="${joint_1_limit}"/>
+      <limit effort="${9.5}" velocity="${pi / 2.0}" lower="0" upper="${joint_1_limit}"/>
       <!--effort - N, N*m-->
       <!--velocity - m/s, rad/s-->
-      <safety_controller k_position="20" k_velocity="${9.5/M_PI / 2.0}" soft_lower_limit="${threshold}" soft_upper_limit="${joint_1_limit_soft}"/>
+      <safety_controller k_position="20" k_velocity="${9.5/pi / 2.0}" soft_lower_limit="${threshold}" soft_upper_limit="${joint_1_limit_soft}"/>
       <!--k_position N/m, N/rad-->
       <!--k_velocity N*s/m, N*s*m/rad-->
       <!--for details: http://www.ros.org/wiki/pr2_controller_manager/safety_limits-->
@@ -85,14 +85,14 @@
 
     <!-- joint between arm_1_link and arm_2_link -->
     <joint name="${name}_joint_2" type="revolute">
-      <origin xyz="0.033 0 0.019" rpy="0 ${-65 * M_PI / 180} 0"/>
+      <origin xyz="0.033 0 0.019" rpy="0 ${-65 * pi / 180} 0"/>
       <parent link="${name}_link_1"/>
       <child link="${name}_link_2"/>
       <axis xyz="0 1 0"/>
       <!--<calibration rising="${arm_2_ref}" falling="${arm_2_ref}"/>-->
       <dynamics damping="1" friction="1"/>
-      <limit effort="${9.5}" velocity="${M_PI / 2.0}" lower="0" upper="${joint_2_limit}"/>
-      <safety_controller k_position="20" k_velocity="${2*9.5/M_PI}" soft_lower_limit="${threshold}" soft_upper_limit="${joint_2_limit_soft}"/>
+      <limit effort="${9.5}" velocity="${pi / 2.0}" lower="0" upper="${joint_2_limit}"/>
+      <safety_controller k_position="20" k_velocity="${2*9.5/pi}" soft_lower_limit="${threshold}" soft_upper_limit="${joint_2_limit_soft}"/>
     </joint>
 
     <link name="${name}_link_2">
@@ -121,21 +121,21 @@
 
     <!-- joint between arm_2_link and arm_3_link -->
     <!--<joint name="${name}_joint_3" type="revolute">
-			<origin xyz="0.000 0.000 0.155" rpy="0 ${146 * M_PI / 180} 0"/>
+			<origin xyz="0.000 0.000 0.155" rpy="0 ${146 * pi / 180} 0"/>
 			<parent link="${name}_link_2"/>
 			<child link="${name}_link_3"/>
 			<axis xyz="0 1 0"/>
 			<dynamics damping="1" friction="1" />
-			<limit effort="${6}" velocity="${M_PI / 2.0}" lower="-${joint_3_limit}" upper="0"/>
+			<limit effort="${6}" velocity="${pi / 2.0}" lower="-${joint_3_limit}" upper="0"/>
                         <safety_controller k_position="20" k_velocity="50" soft_lower_limit="-${joint_3_limit_soft}" soft_upper_limit="${threshold}" />
 		</joint>-->
     <joint name="${name}_joint_3" type="revolute">
-      <origin xyz="0.000 0.000 0.155" rpy="0 ${146 * M_PI / 180} 0"/>
+      <origin xyz="0.000 0.000 0.155" rpy="0 ${146 * pi / 180} 0"/>
       <parent link="${name}_link_2"/>
       <child link="${name}_link_3"/>
       <axis xyz="0 1 0"/>
       <dynamics damping="1" friction="1"/>
-      <limit effort="${6}" velocity="${M_PI / 2.0}" lower="-${joint_3_limit}" upper="0"/>
+      <limit effort="${6}" velocity="${pi / 2.0}" lower="-${joint_3_limit}" upper="0"/>
       <safety_controller k_position="20" k_velocity="50" soft_lower_limit="-${joint_3_limit_soft}" soft_upper_limit="-${threshold}"/>
     </joint>
 
@@ -165,13 +165,13 @@
 
     <!-- joint between arm_3_link and arm_4_link -->
     <joint name="${name}_joint_4" type="revolute">
-      <origin xyz="0.000 0.000 0.135" rpy="0 ${-102.5 * M_PI / 180} 0"/>
+      <origin xyz="0.000 0.000 0.135" rpy="0 ${-102.5 * pi / 180} 0"/>
       <parent link="${name}_link_3"/>
       <child link="${name}_link_4"/>
       <axis xyz="0 1 0"/>
       <!--<calibration rising="${arm_4_ref}" falling="${arm_4_ref}"/>-->
       <dynamics damping="1" friction="1"/>
-      <limit effort="${2}" velocity="${M_PI / 2.0}" lower="0" upper="${joint_4_limit}"/>
+      <limit effort="${2}" velocity="${pi / 2.0}" lower="0" upper="${joint_4_limit}"/>
       <safety_controller k_position="20" k_velocity="100" soft_lower_limit="0" soft_upper_limit="${joint_4_limit_soft}"/>
     </joint>
 
@@ -201,13 +201,13 @@
 
     <!-- joint between arm_4_link and arm_5_link -->
     <joint name="${name}_joint_5" type="revolute">
-      <origin xyz="-0.002 0 0.130" rpy="0 0 ${167.5 * M_PI / 180}"/>
+      <origin xyz="-0.002 0 0.130" rpy="0 0 ${167.5 * pi / 180}"/>
       <parent link="${name}_link_4"/>
       <child link="${name}_link_5"/>
       <axis xyz="0 0 -1"/>
       <!--<calibration rising="${arm_5_ref}" falling="${arm_5_ref}"/>-->
       <dynamics damping="1" friction="1"/>
-      <limit effort="1" velocity="${M_PI / 2.0}" lower="0" upper="${joint_5_limit}"/>
+      <limit effort="1" velocity="${pi / 2.0}" lower="0" upper="${joint_5_limit}"/>
       <safety_controller k_position="20" k_velocity="100" soft_lower_limit="0" soft_upper_limit="${joint_5_limit_soft}"/>
     </joint>
 

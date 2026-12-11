@@ -2,7 +2,6 @@
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
 
   <!-- common properties -->
-  <xacro:property name="M_PI" value="3.1415926535897931"/>
   <xacro:property name="threshold" value="0.001"/>
 
   <!-- fingers limits, values are in meters -->

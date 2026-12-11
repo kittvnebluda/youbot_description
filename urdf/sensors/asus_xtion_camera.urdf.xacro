@@ -29,7 +29,7 @@
       </inertial>
 
       <visual>
-        <origin xyz="0.01 0 0" rpy="${M_PI/2} 0 ${M_PI/2}"/>
+        <origin xyz="0.01 0 0" rpy="${pi/2} 0 ${pi/2}"/>
         <geometry>
           <mesh filename="package://youbot_description/meshes/sensors/asus_xtion_pro_live_base.dae" scale="0.0004 0.0007 0.001"/>
         </geometry>
@@ -37,7 +37,7 @@
       </visual>
 
       <collision>
-        <origin xyz="0.01 0 0" rpy="${M_PI/2} 0 ${M_PI/2}"/>
+        <origin xyz="0.01 0 0" rpy="${pi/2} 0 ${pi/2}"/>
         <geometry>
           <mesh filename="package://youbot_description/meshes/sensors/asus_xtion_pro_live_base.dae" scale="0.0004 0.0007 0.001"/>
         </geometry>
@@ -90,7 +90,7 @@
       </inertial>
 
       <visual>
-        <origin xyz="0.02 -0.03 0" rpy="${M_PI/2} 0 ${M_PI/2}"/>
+        <origin xyz="0.02 -0.03 0" rpy="${pi/2} 0 ${pi/2}"/>
         <geometry>
           <mesh filename="package://youbot_description/meshes/sensors/asus_xtion_pro_live_camera.dae" scale="0.001 0.001 0.001"/>
         </geometry>
@@ -98,7 +98,7 @@
       </visual>
 
       <collision>
-        <origin xyz="0.02 -0.03 0" rpy="${M_PI/2} 0 ${M_PI/2}"/>
+        <origin xyz="0.02 -0.03 0" rpy="${pi/2} 0 ${pi/2}"/>
         <geometry>
           <mesh filename="package://youbot_description/meshes/sensors/asus_xtion_pro_live_camera.dae" scale="0.001 0.001 0.001"/>
         </geometry>
@@ -116,7 +116,7 @@
     </xacro:asus_xtion_eye>
 
     <xacro:asus_xtion_eye suffix="depth_optical" parent="${name}">
-      <origin xyz="${eye_x_offset} ${eye_y_offset - 0.02} 0" rpy="${-M_PI/2} 0 ${-M_PI/2}"/>
+      <origin xyz="${eye_x_offset} ${eye_y_offset - 0.02} 0" rpy="${-pi/2} 0 ${-pi/2}"/>
     </xacro:asus_xtion_eye>
 
     <xacro:asus_xtion_eye suffix="rgb" parent="${name}">
@@ -124,7 +124,7 @@
     </xacro:asus_xtion_eye>
 
     <xacro:asus_xtion_eye suffix="rgb_optical" parent="${name}">
-      <origin xyz="${eye_x_offset} ${eye_y_offset - 0.04} 0" rpy="${-M_PI/2} 0 ${-M_PI/2}"/>
+      <origin xyz="${eye_x_offset} ${eye_y_offset - 0.04} 0" rpy="${-pi/2} 0 ${-pi/2}"/>
     </xacro:asus_xtion_eye>
 
     <xacro:asus_xtion_eye suffix="laser" parent="${name}">
@@ -132,7 +132,7 @@
     </xacro:asus_xtion_eye>
 
     <xacro:asus_xtion_eye suffix="laser_optical" parent="${name}">
-      <origin xyz="${eye_x_offset} ${eye_y_offset - 0.09} 0" rpy="${M_PI/2} 0 ${-M_PI/2}"/>
+      <origin xyz="${eye_x_offset} ${eye_y_offset - 0.09} 0" rpy="${pi/2} 0 ${-pi/2}"/>
     </xacro:asus_xtion_eye>
   </xacro:macro>
 
