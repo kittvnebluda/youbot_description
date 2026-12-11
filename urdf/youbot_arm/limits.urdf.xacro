@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
   <!-- common properties -->
-  <xacro:property name="threshold" value="0.01"/>
+  <xacro:property name="arm_threshold" value="0.01"/>
   <!-- arm limits positions (deg) -->
   <xacro:property name="joint_1_limit" value="${pi * (169 + 169) / 180}"/>
   <xacro:property name="joint_2_limit" value="${pi * (90 + 65) / 180}"/>
   <xacro:property name="joint_3_limit" value="${pi * (146 + 151) / 180}"/>
   <xacro:property name="joint_4_limit" value="${pi * (102.5 + 102.5) / 180}"/>
   <xacro:property name="joint_5_limit" value="${pi * (167.5 + 167.5) / 180}"/>
-  <xacro:property name="joint_1_limit_soft" value="${pi * (169 + 169) / 180 - threshold}"/>
-  <xacro:property name="joint_2_limit_soft" value="${pi * (90 + 65) / 180 - threshold}"/>
-  <xacro:property name="joint_3_limit_soft" value="${pi * (146 + 151) / 180 - threshold}"/>
-  <xacro:property name="joint_4_limit_soft" value="${pi * (102.5 + 102.5) / 180 - threshold}"/>
-  <xacro:property name="joint_5_limit_soft" value="${pi * (167.5 + 167.5) / 180 - threshold}"/>
+  <xacro:property name="joint_1_limit_soft" value="${pi * (169 + 169) / 180 - arm_threshold}"/>
+  <xacro:property name="joint_2_limit_soft" value="${pi * (90 + 65) / 180 - arm_threshold}"/>
+  <xacro:property name="joint_3_limit_soft" value="${pi * (146 + 151) / 180 - arm_threshold}"/>
+  <xacro:property name="joint_4_limit_soft" value="${pi * (102.5 + 102.5) / 180 - arm_threshold}"/>
+  <xacro:property name="joint_5_limit_soft" value="${pi * (167.5 + 167.5) / 180 - arm_threshold}"/>
   <!-- dynamic properties : mass (kg) Alu data sheet -->
   <xacro:property name="link_0_mass" value="0.845"/>
   <xacro:property name="link_1_mass" value="2.412"/>
